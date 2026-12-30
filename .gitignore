@@ -1,0 +1,14 @@
+*
+!/.github/
+!/.github/workflows/
+!/.github/workflows/build.yml
+!/*.cs
+!/Airway.manifest
+!/View.xaml
+!/eye.png
+!/Airway-eye.ico
+!/services.json
+!/build.ps1
+!/README.md
+!/LICENSE
+!/.gitignore
